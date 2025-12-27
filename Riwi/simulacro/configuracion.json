@@ -1,0 +1,9 @@
+{
+  "limites_por_tipo": {
+    "ESTUDIANTE": 2,
+    "DOCENTE": 4,
+    "ADMINISTRATIVO": 6
+  }
+}
+// 👉 Aquí se definen las reglas del sistema
+// 👉 El programa lee este archivo, no tiene valores “quemados” 
